@@ -1,4 +1,4 @@
-1. Skład grupy: Mateusz Andrysiak, Adam Sowiński
+1. Skład grupy: Mateusz Andrysiak, Adam Sowiński, Marcin Korbus
 2. Temat projektu: Gra typu Shooter 2D
 3. Rodzaj aplikacji: Desktopowa
 4. Języki programowania: JavaScript
