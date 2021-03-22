@@ -1,5 +1,5 @@
-1. Skład grupy:
-2. Temat projektu:
-3. Rodzaj aplikacji:
-4. Języki programowania:
+1. Skład grupy: Mateusz Andrysiak, 
+2. Temat projektu: Gra typu Shooter 2D
+3. Rodzaj aplikacji: Desktopowa
+4. Języki programowania: JavaScript
 5. opis
